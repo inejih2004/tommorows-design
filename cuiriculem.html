@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Overview - Learn English with Inejih</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #FFF5F5 0%, #F0F9FF 50%, #F0FDF4 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+        
+        .progress-bar {
+            background: linear-gradient(90deg, #10B981 0%, #34D399 100%);
+            height: 8px;
+            border-radius: 4px;
+            transition: width 0.5s ease;
+        }
+        
+        .unlock-badge {
+            background: linear-gradient(135deg, #F59E0B, #EAB308);
+            animation: pulse 2s infinite;
+        }
+        
+        .premium-badge {
+            background: linear-gradient(135deg, #8B5CF6, #A855F7);
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .floating-icon {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .skill-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .mockup-phone {
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+            border: 6px solid #333;
+            border-radius: 25px;
+        }
+        
+        .level-icon {
+            transition: transform 0.3s ease;
+        }
+        
+        .level-icon:hover {
+            transform: rotate(10deg) scale(1.1);
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen">
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-filter backdrop-blur-lg sticky top-0 z-50 py-4 px-6 shadow-sm">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">I</span>
+                </div>
+                <h1 class="text-2xl font-bold text-gray-800">Inejih</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Home</a>
+                <a href="#" class="text-purple-600 font-semibold">Curriculum</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Progress</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Profile</a>
+            </nav>
+            <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                Upgrade
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 px-6">
+        <div class="max-w-7xl mx-auto text-center">
+            <div class="floating-icon inline-block mb-6">
+                <div class="w-20 h-20 bg-gradient-to-r from-blue-400 to-purple-500 rounded-full flex items-center justify-center text-4xl">
+                    🎯
+                </div>
+            </div>
+            <h1 class="text-5xl lg:text-6xl font-black text-gray-800 mb-6">
+                Your English Learning
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">Journey</span>
+            </h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                Master English step by step with our structured CEFR-aligned curriculum. From complete beginner to advanced fluency.
+            </p>
+        </div>
+    </section>
+
+    <!-- CEFR Level Cards -->
+    <section class="py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid gap-6">
+                <!-- A1 Level -->
+                <div class="card-hover bg-gradient-to-r from-green-100 to-emerald-100 rounded-3xl p-8 shadow-lg">
+                    <div class="flex flex-col lg:flex-row items-center justify-between">
+                        <div class="flex items-center space-x-6 mb-6 lg:mb-0">
+                            <div class="level-icon w-16 h-16 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full flex items-center justify-center text-3xl">
+                                📚
+                            </div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-gray-800">A1 – Beginner</h3>
+                                <p class="text-lg text-gray-600">Vocabulary, Basic Speaking, Listening</p>
+                                <div class="flex items-center mt-2">
+                                    <div class="w-32 bg-gray-200 rounded-full h-2 mr-3">
+                                        <div class="progress-bar w-full"></div>
+                                    </div>
+                                    <span class="text-sm font-medium text-green-600">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <button class="bg-gradient-to-r from-green-500 to-emerald-600 text-white px-6 py-3 rounded-full font-bold shadow-lg">
+                                ✅ Start Free
+                            </button>
+                            <span class="text-sm text-gray-500">500+ words • 20 lessons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- A2 Level -->
+                <div class="card-hover bg-gradient-to-r from-blue-100 to-cyan-100 rounded-3xl p-8 shadow-lg">
+                    <div class="flex flex-col lg:flex-row items-center justify-between">
+                        <div class="flex items-center space-x-6 mb-6 lg:mb-0">
+                            <div class="level-icon w-16 h-16 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full flex items-center justify-center text-3xl">
+                                🎧
+                            </div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-gray-800">A2 – Elementary</h3>
+                                <p class="text-lg text-gray-600">Conversations, Grammar, Reading</p>
+                                <div class="flex items-center mt-2">
+                                    <div class="w-32 bg-gray-200 rounded-full h-2 mr-3">
+                                        <div class="progress-bar w-3/4"></div>
+                                    </div>
+                                    <span class="text-sm font-medium text-blue-600">75% Complete</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <button class="bg-gradient-to-r from-blue-500 to-cyan-600 text-white px-6 py-3 rounded-full font-bold shadow-lg">
+                                📖 Continue
+                            </button>
+                            <span class="text-sm text-gray-500">800+ words • 25 lessons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- B1 Level -->
+                <div class="card-hover bg-gradient-to-r from-purple-100 to-violet-100 rounded-3xl p-8 shadow-lg">
+                    <div class="flex flex-col lg:flex-row items-center justify-between">
+                        <div class="flex items-center space-x-6 mb-6 lg:mb-0">
+                            <div class="level-icon w-16 h-16 bg-gradient-to-r from-purple-400 to-violet-500 rounded-full flex items-center justify-center text-3xl">
+                                💬
+                            </div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-gray-800">B1 – Intermediate</h3>
+                                <p class="text-lg text-gray-600">Complex Topics, Writing, Fluency</p>
+                                <div class="flex items-center mt-2">
+                                    <div class="w-32 bg-gray-200 rounded-full h-2 mr-3">
+                                        <div class="progress-bar w-1/4"></div>
+                                    </div>
+                                    <span class="text-sm font-medium text-purple-600">25% Complete</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <button class="unlock-badge text-white px-6 py-3 rounded-full font-bold shadow-lg">
+                                🔓 Unlock with Points
+                            </button>
+                            <span class="text-sm text-gray-500">1200+ words • 30 lessons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- B2 Level -->
+                <div class="card-hover bg-gradient-to-r from-orange-100 to-amber-100 rounded-3xl p-8 shadow-lg">
+                    <div class="flex flex-col lg:flex-row items-center justify-between">
+                        <div class="flex items-center space-x-6 mb-6 lg:mb-0">
+                            <div class="level-icon w-16 h-16 bg-gradient-to-r from-orange-400 to-amber-500 rounded-full flex items-center justify-center text-3xl">
+                                ✍️
+                            </div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-gray-800">B2 – Upper Intermediate</h3>
+                                <p class="text-lg text-gray-600">Advanced Grammar, Essays, Debates</p>
+                                <div class="flex items-center mt-2">
+                                    <div class="w-32 bg-gray-200 rounded-full h-2 mr-3">
+                                        <div class="bg-gray-300 w-0 h-2 rounded-full"></div>
+                                    </div>
+                                    <span class="text-sm font-medium text-gray-500">Locked</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <button class="unlock-badge text-white px-6 py-3 rounded-full font-bold shadow-lg">
+                                🔓 Unlock with Points
+                            </button>
+                            <span class="text-sm text-gray-500">1500+ words • 35 lessons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- C1 Level -->
+                <div class="card-hover bg-gradient-to-r from-pink-100 to-rose-100 rounded-3xl p-8 shadow-lg">
+                    <div class="flex flex-col lg:flex-row items-center justify-between">
+                        <div class="flex items-center space-x-6 mb-6 lg:mb-0">
+                            <div class="level-icon w-16 h-16 bg-gradient-to-r from-pink-400 to-rose-500 rounded-full flex items-center justify-center text-3xl">
+                                ⭐
+                            </div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-gray-800">C1 – Advanced</h3>
+                                <p class="text-lg text-gray-600">Professional English, Presentations</p>
+                                <div class="flex items-center mt-2">
+                                    <div class="w-32 bg-gray-200 rounded-full h-2 mr-3">
+                                        <div class="bg-gray-300 w-0 h-2 rounded-full"></div>
+                                    </div>
+                                    <span class="text-sm font-medium text-gray-500">Premium Only</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <button class="premium-badge text-white px-6 py-3 rounded-full font-bold shadow-lg">
+                                👑 Upgrade Required
+                            </button>
+                            <span class="text-sm text-gray-500">2000+ words • 40 lessons</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- C2 Level -->
+                <div class="card-hover bg-gradient-to-r from-indigo-100 to-purple-100 rounded-3xl p-8 shadow-lg">
+                    <div class="flex flex-col lg:flex-row items-center justify-between">
+                        <div class="flex items-center space-x-6 mb-6 lg:mb-0">
+                            <div class="level-icon w-16 h-16 bg-gradient-to-r from-indigo-400 to-purple-500 rounded-full flex items-center justify-center text-3xl">
+                                🏆
+                            </div>
+                            <div>
+                                <h3 class="text-3xl font-bold text-gray-800">C2 – Mastery</h3>
+                                <p class="text-lg text-gray-600">Native-like Fluency, Academic Writing</p>
+                                <div class="flex items-center mt-2">
+                                    <div class="w-32 bg-gray-200 rounded-full h-2 mr-3">
+                                        <div class="bg-gray-300 w-0 h-2 rounded-full"></div>
+                                    </div>
+                                    <span class="text-sm font-medium text-gray-500">Premium Only</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center space-y-3">
+                            <button class="premium-badge text-white px-6 py-3 rounded-full font-bold shadow-lg">
+                                👑 Upgrade Required
+                            </button>
+                            <span class="text-sm text-gray-500">3000+ words • 50 lessons</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You'll Learn Banner -->
+    <section class="py-20 px-6 bg-gradient-to-r from-blue-50 via-purple-50 to-pink-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-800 mb-6">
+                    What You'll Learn in 
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Each Level</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Every level includes comprehensive training across all essential English skills
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-8">
+                <!-- Vocabulary Practice -->
+                <div class="skill-card rounded-3xl p-6 text-center">
+                    <div class="mockup-phone w-32 h-48 mx-auto mb-6 p-3">
+                        <div class="bg-gradient-to-r from-green-400 to-emerald-500 rounded-2xl h-full p-3 text-white">
+                            <div class="text-center">
+                                <div class="text-3xl mb-2">🍎</div>
+                                <div class="font-bold">Apple</div>
+                                <div class="text-xs opacity-80">/ˈæpəl/</div>
+                                <div class="bg-white/20 rounded-lg p-2 mt-3">
+                                    <div class="text-xs">A red fruit</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Vocabulary Practice</h3>
+                    <p class="text-gray-600 text-sm">
+                        Learn new words with visual flashcards, pronunciation guides, and contextual examples.
+                    </p>
+                </div>
+
+                <!-- Speaking Assignments -->
+                <div class="skill-card rounded-3xl p-6 text-center">
+                    <div class="mockup-phone w-32 h-48 mx-auto mb-6 p-3">
+                        <div class="bg-gradient-to-r from-blue-400 to-cyan-500 rounded-2xl h-full p-3 text-white">
+                            <div class="text-center">
+                                <div class="w-16 h-16 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <span class="text-2xl">🎤</span>
+                                </div>
+                                <div class="text-xs mb-2">Say: "Hello!"</div>
+                                <div class="flex justify-center space-x-1">
+                                    <div class="w-1 h-4 bg-white/60 rounded"></div>
+                                    <div class="w-1 h-6 bg-white rounded"></div>
+                                    <div class="w-1 h-3 bg-white/60 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Speaking Assignments</h3>
+                    <p class="text-gray-600 text-sm">
+                        Practice pronunciation with AI feedback and record yourself speaking in real conversations.
+                    </p>
+                </div>
+
+                <!-- Writing Journals -->
+                <div class="skill-card rounded-3xl p-6 text-center">
+                    <div class="mockup-phone w-32 h-48 mx-auto mb-6 p-3">
+                        <div class="bg-gradient-to-r from-purple-400 to-pink-500 rounded-2xl h-full p-3 text-white">
+                            <div class="text-center">
+                                <div class="text-lg font-bold mb-2">My Day</div>
+                                <div class="bg-white/20 rounded-lg p-2 text-xs text-left">
+                                    <div>Today I went to...</div>
+                                    <div>It was very...</div>
+                                    <div>I felt happy...</div>
+                                </div>
+                                <div class="mt-2 text-xs">✅ Grammar: Good!</div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Writing Journals</h3>
+                    <p class="text-gray-600 text-sm">
+                        Express yourself through guided writing exercises with instant grammar and style feedback.
+                    </p>
+                </div>
+
+                <!-- Listening Practice -->
+                <div class="skill-card rounded-3xl p-6 text-center">
+                    <div class="mockup-phone w-32 h-48 mx-auto mb-6 p-3">
+                        <div class="bg-gradient-to-r from-orange-400 to-amber-500 rounded-2xl h-full p-3 text-white">
+                            <div class="text-center">
+                                <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-3">
+                                    <span class="text-2xl">🔊</span>
+                                </div>
+                                <div class="text-xs mb-2">"The weather is nice today"</div>
+                                <div class="space-y-1">
+                                    <div class="bg-white/20 rounded p-1 text-xs">Sunny</div>
+                                    <div class="bg-green-300 text-green-800 rounded p-1 text-xs">Nice</div>
+                                    <div class="bg-white/20 rounded p-1 text-xs">Cold</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Listening Practice</h3>
+                    <p class="text-gray-600 text-sm">
+                        Improve comprehension with native speaker audio, dialogues, and interactive exercises.
+                    </p>
+                </div>
+
+                <!-- AI Feedback -->
+                <div class="skill-card rounded-3xl p-6 text-center">
+                    <div class="mockup-phone w-32 h-48 mx-auto mb-6 p-3">
+                        <div class="bg-gradient-to-r from-indigo-400 to-purple-500 rounded-2xl h-full p-3 text-white">
+                            <div class="text-center">
+                                <div class="text-2xl mb-2">🤖</div>
+                                <div class="text-xs font-bold mb-2">AI Feedback</div>
+                                <div class="bg-white/20 rounded-lg p-2 text-xs">
+                                    <div>✅ Pronunciation: 95%</div>
+                                    <div>✅ Grammar: Perfect!</div>
+                                    <div>💡 Try: "very good" → "excellent"</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">AI Feedback</h3>
+                    <p class="text-gray-600 text-sm">
+                        Get personalized insights and suggestions to improve faster with smart AI analysis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="bg-gradient-to-r from-purple-600 via-pink-600 to-red-500 rounded-3xl p-12 text-white shadow-2xl">
+                <div class="floating-icon inline-block mb-6">
+                    <div class="text-6xl">🚀</div>
+                </div>
+                <h2 class="text-4xl lg:text-5xl font-black mb-6">
+                    Ready to Start Your Journey?
+                </h2>
+                <p class="text-xl mb-8 opacity-90">
+                    Join thousands of learners who've transformed their English skills with our proven curriculum
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-purple-600 px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all hover:scale-105">
+                        🎯 Take Placement Test
+                    </button>
+                    <button class="bg-yellow-300 text-yellow-800 px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all hover:scale-105">
+                        📱 Download App
+                    </button>
+                </div>
+                <div class="mt-8 text-white/80">
+                    <p>✅ Start with A1 for free • ✅ Unlock levels with points • ✅ Premium for advanced levels</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Add interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate progress bars on scroll
+            const progressBars = document.querySelectorAll('.progress-bar');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.width = entry.target.classList.contains('w-full') ? '100%' : 
+                                                  entry.target.classList.contains('w-3/4') ? '75%' : 
+                                                  entry.target.classList.contains('w-1/4') ? '25%' : '0%';
+                    }
+                });
+            });
+            
+            progressBars.forEach(bar => observer.observe(bar));
+            
+            // Add click effects to cards
+            document.querySelectorAll('.card-hover').forEach(card => {
+                card.addEventListener('click', function() {
+                    this.style.transform = 'scale(0.98)';
+                    setTimeout(() => {
+                        this.style.transform = '';
+                    }, 150);
+                });
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'969f934503ed50f9',t:'MTc1NDMyNjQ1Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

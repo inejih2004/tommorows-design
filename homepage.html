@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn English with Inejih - From Zero to Hero</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #FFE5E5 0%, #E5F3FF 50%, #E5FFE5 100%);
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #FFB6C1 0%, #87CEEB 50%, #98FB98 100%);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .soft-shadow {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        .floating-delayed {
+            animation: floating 3s ease-in-out infinite;
+            animation-delay: 1.5s;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .scroll-container {
+            scroll-behavior: smooth;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+        }
+        
+        .scroll-container::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .sticky-header {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.9);
+        }
+        
+        .pulse-button {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .app-mockup {
+            background: linear-gradient(145deg, #ffffff, #f0f0f0);
+            border: 8px solid #333;
+            border-radius: 30px;
+        }
+        
+        .icon-bounce {
+            transition: transform 0.3s ease;
+        }
+        
+        .icon-bounce:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+    </style>
+</head>
+<body class="gradient-bg">
+    <!-- Sticky Header -->
+    <header class="sticky-header fixed top-0 w-full z-50 py-4 px-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">I</span>
+                </div>
+                <h1 class="text-2xl font-bold text-gray-800">Inejih</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Features</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Pricing</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">About</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">العربية</a>
+            </nav>
+            <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                Sign In
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-24 pb-16 px-6 overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left fade-in">
+                    <h1 class="text-5xl lg:text-7xl font-black text-white mb-6 leading-tight">
+                        From Zero to 
+                        <span class="text-yellow-300">Hero</span>
+                        <br>Learn by Doing
+                    </h1>
+                    <p class="text-xl lg:text-2xl text-white/90 mb-8 leading-relaxed">
+                        Master English with daily vocabulary, speaking, writing, and smart feedback.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <button class="pulse-button bg-gradient-to-r from-cyan-400 to-blue-500 text-white px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all">
+                            🎯 Take Free Placement Test
+                        </button>
+                        <button class="bg-gradient-to-r from-violet-500 to-purple-600 text-white px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all">
+                            📱 Download the App
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- App Mockups -->
+                <div class="relative">
+                    <div class="floating app-mockup w-64 h-96 mx-auto relative soft-shadow">
+                        <div class="p-6 h-full bg-white rounded-3xl">
+                            <div class="bg-gradient-to-r from-purple-400 to-pink-400 rounded-2xl p-4 mb-4">
+                                <h3 class="text-white font-bold text-lg">Daily Vocabulary</h3>
+                                <div class="bg-white/20 rounded-lg p-3 mt-3">
+                                    <div class="text-white text-2xl mb-2">🍎</div>
+                                    <div class="text-white font-semibold">Apple</div>
+                                    <div class="text-white/80 text-sm">/ˈæpəl/</div>
+                                </div>
+                            </div>
+                            <div class="space-y-3">
+                                <div class="bg-blue-50 rounded-xl p-3">
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center">
+                                            <span class="text-white text-sm">🗣️</span>
+                                        </div>
+                                        <span class="text-gray-700 font-medium">Speaking Practice</span>
+                                    </div>
+                                </div>
+                                <div class="bg-green-50 rounded-xl p-3">
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center">
+                                            <span class="text-white text-sm">✍️</span>
+                                        </div>
+                                        <span class="text-gray-700 font-medium">Writing Journal</span>
+                                    </div>
+                                </div>
+                                <div class="bg-yellow-50 rounded-xl p-3">
+                                    <div class="flex items-center space-x-2">
+                                        <div class="w-8 h-8 bg-yellow-500 rounded-full flex items-center justify-center">
+                                            <span class="text-white text-sm">📊</span>
+                                        </div>
+                                        <span class="text-gray-700 font-medium">Progress Dashboard</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Elements -->
+                    <div class="floating-delayed absolute -top-10 -right-10 w-20 h-20 bg-yellow-300 rounded-full flex items-center justify-center text-3xl">
+                        ⭐
+                    </div>
+                    <div class="floating absolute -bottom-5 -left-10 w-16 h-16 bg-pink-300 rounded-full flex items-center justify-center text-2xl">
+                        💡
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Inejih Works -->
+    <section class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-800 mb-6">
+                    Why <span class="text-purple-600">Inejih</span> Works
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Our AI-powered platform adapts to your learning style and keeps you motivated every step of the way.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl p-8 card-shadow text-center icon-bounce">
+                    <div class="w-20 h-20 bg-gradient-to-r from-blue-400 to-cyan-500 rounded-full flex items-center justify-center mx-auto mb-6 text-4xl">
+                        🤖
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">AI Assistant</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Smart AI provides instant feedback and personalized learning paths based on your progress and goals.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-3xl p-8 card-shadow text-center icon-bounce">
+                    <div class="w-20 h-20 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full flex items-center justify-center mx-auto mb-6 text-4xl">
+                        🔔
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Daily Notifications</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Stay consistent with gentle reminders and daily challenges that fit perfectly into your schedule.
+                    </p>
+                </div>
+                
+                <div class="bg-white rounded-3xl p-8 card-shadow text-center icon-bounce">
+                    <div class="w-20 h-20 bg-gradient-to-r from-purple-400 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-6 text-4xl">
+                        📈
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Personalized Feedback</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Get detailed insights on your pronunciation, grammar, and vocabulary to improve faster than ever.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- See It in Action -->
+    <section class="py-20 px-6 bg-gradient-to-r from-purple-50 to-pink-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-black text-gray-800 mb-6">
+                    See It in <span class="text-purple-600">Action</span>
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Experience the magic of interactive learning
+                </p>
+            </div>
+            
+            <div class="scroll-container flex space-x-6 overflow-x-auto pb-6">
+                <!-- Vocabulary Task -->
+                <div class="flex-shrink-0 w-80">
+                    <div class="bg-white rounded-3xl p-6 soft-shadow">
+                        <div class="bg-gradient-to-r from-blue-400 to-cyan-500 rounded-2xl p-4 mb-4">
+                            <h3 class="text-white font-bold text-lg mb-3">Vocabulary Challenge</h3>
+                            <div class="bg-white rounded-xl p-4">
+                                <div class="text-4xl mb-3 text-center">🏠</div>
+                                <div class="text-center">
+                                    <div class="text-gray-800 font-bold text-xl">House</div>
+                                    <div class="text-gray-500">/haʊs/</div>
+                                </div>
+                                <div class="mt-4 space-y-2">
+                                    <button class="w-full bg-green-100 text-green-800 py-2 rounded-lg font-medium">Home</button>
+                                    <button class="w-full bg-gray-100 text-gray-600 py-2 rounded-lg">Car</button>
+                                    <button class="w-full bg-gray-100 text-gray-600 py-2 rounded-lg">Tree</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Speaking Practice -->
+                <div class="flex-shrink-0 w-80">
+                    <div class="bg-white rounded-3xl p-6 soft-shadow">
+                        <div class="bg-gradient-to-r from-green-400 to-emerald-500 rounded-2xl p-4 mb-4">
+                            <h3 class="text-white font-bold text-lg mb-3">Speaking Practice</h3>
+                            <div class="bg-white rounded-xl p-4">
+                                <div class="text-center mb-4">
+                                    <div class="w-20 h-20 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-3">
+                                        <span class="text-white text-2xl">🎤</span>
+                                    </div>
+                                    <div class="text-gray-800 font-medium">Say: "Hello, how are you?"</div>
+                                </div>
+                                <div class="flex justify-center space-x-2 mb-4">
+                                    <div class="w-2 h-8 bg-blue-400 rounded-full"></div>
+                                    <div class="w-2 h-12 bg-blue-500 rounded-full"></div>
+                                    <div class="w-2 h-6 bg-blue-300 rounded-full"></div>
+                                    <div class="w-2 h-10 bg-blue-400 rounded-full"></div>
+                                </div>
+                                <div class="text-center text-green-600 font-medium">Great pronunciation! 95%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Writing Journal -->
+                <div class="flex-shrink-0 w-80">
+                    <div class="bg-white rounded-3xl p-6 soft-shadow">
+                        <div class="bg-gradient-to-r from-purple-400 to-pink-500 rounded-2xl p-4 mb-4">
+                            <h3 class="text-white font-bold text-lg mb-3">Writing Journal</h3>
+                            <div class="bg-white rounded-xl p-4">
+                                <div class="text-gray-800 font-medium mb-3">Today's Topic: My Weekend</div>
+                                <div class="bg-gray-50 rounded-lg p-3 mb-3 text-sm text-gray-600">
+                                    "I went to the park with my family. We had a picnic and played games..."
+                                </div>
+                                <div class="flex items-center space-x-2">
+                                    <div class="flex-1 bg-green-100 rounded-full h-2">
+                                        <div class="bg-green-500 h-2 rounded-full w-3/4"></div>
+                                    </div>
+                                    <span class="text-green-600 text-sm font-medium">Good!</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Start for Free Banner -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 rounded-3xl p-12 text-center text-white card-shadow">
+                <div class="mb-6">
+                    <span class="bg-yellow-300 text-yellow-800 px-4 py-2 rounded-full font-bold text-lg">
+                        CEFR Level A1 - Perfect for Beginners!
+                    </span>
+                </div>
+                <h2 class="text-4xl lg:text-6xl font-black mb-6">
+                    Start for <span class="text-yellow-300">FREE</span>
+                </h2>
+                <p class="text-xl lg:text-2xl mb-8 opacity-90">
+                    Join thousands of learners who transformed their English skills with Inejih
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-blue-600 px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all hover:scale-105">
+                        🚀 Start Learning Now
+                    </button>
+                    <button class="bg-yellow-300 text-yellow-800 px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all hover:scale-105">
+                        📊 Check Your Level
+                    </button>
+                </div>
+                <div class="mt-8 text-white/80">
+                    <p>✅ No credit card required • ✅ 7-day free trial • ✅ Cancel anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold text-lg">I</span>
+                        </div>
+                        <h3 class="text-2xl font-bold">Inejih</h3>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        Transform your English learning journey with AI-powered lessons and personalized feedback.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Features</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Vocabulary Builder</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Speaking Practice</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Writing Journal</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Progress Tracking</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Community</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">العربية</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Download</h4>
+                    <div class="space-y-3">
+                        <a href="#" class="block bg-gray-700 rounded-lg p-3 hover:bg-gray-600 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <span class="text-2xl">📱</span>
+                                <div>
+                                    <div class="font-medium">App Store</div>
+                                    <div class="text-sm text-gray-400">iOS App</div>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="block bg-gray-700 rounded-lg p-3 hover:bg-gray-600 transition-colors">
+                            <div class="flex items-center space-x-3">
+                                <span class="text-2xl">🤖</span>
+                                <div>
+                                    <div class="font-medium">Google Play</div>
+                                    <div class="text-sm text-gray-400">Android App</div>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 Inejih. All rights reserved. Made with ❤️ for English learners worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Add smooth scrolling and interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate elements on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                    }
+                });
+            }, observerOptions);
+            
+            // Observe all cards and sections
+            document.querySelectorAll('.card-shadow, .soft-shadow').forEach(el => {
+                observer.observe(el);
+            });
+            
+            // Add click effects to buttons
+            document.querySelectorAll('button').forEach(button => {
+                button.addEventListener('click', function(e) {
+                    // Create ripple effect
+                    const ripple = document.createElement('span');
+                    const rect = this.getBoundingClientRect();
+                    const size = Math.max(rect.width, rect.height);
+                    const x = e.clientX - rect.left - size / 2;
+                    const y = e.clientY - rect.top - size / 2;
+                    
+                    ripple.style.width = ripple.style.height = size + 'px';
+                    ripple.style.left = x + 'px';
+                    ripple.style.top = y + 'px';
+                    ripple.classList.add('ripple');
+                    
+                    this.appendChild(ripple);
+                    
+                    setTimeout(() => {
+                        ripple.remove();
+                    }, 600);
+                });
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'969f8de42334791e',t:'MTc1NDMyNjIzMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

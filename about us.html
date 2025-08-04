@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Learn English with Inejih</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Kalam:wght@300;400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .serif-font {
+            font-family: 'Crimson Text', serif;
+        }
+        
+        .handwritten {
+            font-family: 'Kalam', cursive;
+        }
+        
+        .scrapbook-bg {
+            background: linear-gradient(135deg, #F5F1EB 0%, #F0EDE6 50%, #EBE8E1 100%);
+        }
+        
+        .warm-beige {
+            background: #F5F1EB;
+        }
+        
+        .warm-olive {
+            background: #A8B5A0;
+        }
+        
+        .warm-coral {
+            background: #E8A598;
+        }
+        
+        .paper-texture {
+            background-image: 
+                radial-gradient(circle at 1px 1px, rgba(0,0,0,.15) 1px, transparent 0);
+            background-size: 20px 20px;
+            background-color: #FFF9F5;
+        }
+        
+        .sticky-note {
+            background: #FFE066;
+            transform: rotate(-2deg);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            position: relative;
+        }
+        
+        .sticky-note::before {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 30px;
+            height: 15px;
+            background: rgba(0,0,0,0.1);
+            border-radius: 0 0 10px 10px;
+        }
+        
+        .timeline-dot {
+            background: #E8A598;
+            border: 4px solid #FFF9F5;
+            box-shadow: 0 0 0 3px #E8A598;
+        }
+        
+        .sketch-border {
+            border: 3px solid #8B7355;
+            border-radius: 15px;
+            position: relative;
+        }
+        
+        .sketch-border::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            border: 2px dashed #A8B5A0;
+            border-radius: 18px;
+            opacity: 0.6;
+        }
+        
+        .floating-element {
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+        
+        .handwritten-quote {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            color: #8B7355;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        
+        .founder-illustration {
+            background: linear-gradient(145deg, #F5F1EB, #E8E4DD);
+            border-radius: 20px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .founder-illustration::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23A8B5A0' fill-opacity='0.1'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+        
+        .vision-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 2px solid #E8A598;
+            transition: all 0.3s ease;
+        }
+        
+        .vision-card:hover {
+            transform: translateY(-5px) rotate(1deg);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        
+        .doodle {
+            position: absolute;
+            opacity: 0.6;
+            color: #A8B5A0;
+        }
+    </style>
+</head>
+<body class="scrapbook-bg min-h-screen">
+    <!-- Header -->
+    <header class="bg-white/80 backdrop-filter backdrop-blur-lg sticky top-0 z-50 py-4 px-6 shadow-sm">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">I</span>
+                </div>
+                <h1 class="text-2xl font-bold text-gray-800">Inejih</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Home</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Curriculum</a>
+                <a href="#" class="text-purple-600 font-semibold">About</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Contact</a>
+            </nav>
+            <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                Start Learning
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Founder -->
+    <section class="py-20 px-6 relative overflow-hidden">
+        <!-- Decorative doodles -->
+        <div class="doodle text-6xl top-20 left-10 absolute">📚</div>
+        <div class="doodle text-4xl top-32 right-20 absolute">✨</div>
+        <div class="doodle text-5xl bottom-20 left-20 absolute">💡</div>
+        
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Founder Portrait -->
+                <div class="relative">
+                    <div class="founder-illustration sketch-border relative z-10">
+                        <!-- SVG Illustration of Founder -->
+                        <svg viewBox="0 0 400 500" class="w-full h-auto">
+                            <!-- Background -->
+                            <rect width="400" height="500" fill="#F5F1EB"/>
+                            
+                            <!-- Desk -->
+                            <rect x="50" y="400" width="300" height="80" fill="#8B7355" rx="10"/>
+                            
+                            <!-- Laptop -->
+                            <rect x="120" y="350" width="160" height="100" fill="#2D3748" rx="8"/>
+                            <rect x="130" y="360" width="140" height="80" fill="#4A5568" rx="4"/>
+                            <rect x="135" y="365" width="130" height="70" fill="#E2E8F0" rx="2"/>
+                            
+                            <!-- Books Stack -->
+                            <rect x="70" y="370" width="40" height="8" fill="#E53E3E" rx="2"/>
+                            <rect x="72" y="362" width="36" height="8" fill="#3182CE" rx="2"/>
+                            <rect x="74" y="354" width="32" height="8" fill="#38A169" rx="2"/>
+                            
+                            <!-- Person Body -->
+                            <ellipse cx="200" cy="320" rx="60" ry="80" fill="#E8A598"/>
+                            
+                            <!-- Arms -->
+                            <ellipse cx="150" cy="280" rx="15" ry="40" fill="#E8A598" transform="rotate(-20 150 280)"/>
+                            <ellipse cx="250" cy="280" rx="15" ry="40" fill="#E8A598" transform="rotate(20 250 280)"/>
+                            
+                            <!-- Head -->
+                            <circle cx="200" cy="200" r="50" fill="#E8A598"/>
+                            
+                            <!-- Hair -->
+                            <path d="M150 180 Q200 150 250 180 Q240 160 200 160 Q160 160 150 180" fill="#4A5568"/>
+                            
+                            <!-- Eyes -->
+                            <circle cx="185" cy="190" r="3" fill="#2D3748"/>
+                            <circle cx="215" cy="190" r="3" fill="#2D3748"/>
+                            
+                            <!-- Smile -->
+                            <path d="M180 210 Q200 225 220 210" stroke="#2D3748" stroke-width="2" fill="none"/>
+                            
+                            <!-- Headphones -->
+                            <rect x="160" y="175" width="80" height="8" fill="#4A5568" rx="4"/>
+                            <circle cx="165" cy="185" r="12" fill="#4A5568"/>
+                            <circle cx="235" cy="185" r="12" fill="#4A5568"/>
+                            <circle cx="165" cy="185" r="8" fill="#E53E3E"/>
+                            <circle cx="235" cy="185" r="8" fill="#E53E3E"/>
+                            
+                            <!-- Floating elements -->
+                            <text x="320" y="150" font-family="Arial" font-size="20" fill="#A8B5A0">📖</text>
+                            <text x="80" y="120" font-family="Arial" font-size="24" fill="#E8A598">🎧</text>
+                            <text x="300" y="250" font-family="Arial" font-size="18" fill="#8B7355">💻</text>
+                        </svg>
+                    </div>
+                    
+                    <!-- Floating sticky notes -->
+                    <div class="floating-element sticky-note absolute -top-5 -right-5 p-3 handwritten text-sm max-w-32">
+                        "Practice makes perfect!"
+                    </div>
+                    <div class="floating-element sticky-note absolute -bottom-5 -left-5 p-3 handwritten text-sm max-w-32" style="animation-delay: 2s;">
+                        "Never give up!"
+                    </div>
+                </div>
+                
+                <!-- About Text -->
+                <div class="space-y-8">
+                    <div class="paper-texture p-8 rounded-2xl">
+                        <h1 class="serif-font text-5xl lg:text-6xl font-bold text-gray-800 mb-6">
+                            Hi, I'm <span class="text-coral-600" style="color: #E8A598;">Ahmed</span>
+                        </h1>
+                        <p class="serif-font text-xl text-gray-700 leading-relaxed mb-6">
+                            Just a few years ago, I couldn't speak a single word of English. Today, I'm fluent and helping thousands of others on their journey.
+                        </p>
+                        <p class="serif-font text-lg text-gray-600 leading-relaxed">
+                            I created Inejih because I believe that if someone like me—who started from absolute zero—can master English, then anyone can. This is my story, and it can be yours too.
+                        </p>
+                    </div>
+                    
+                    <!-- Handwritten Quote -->
+                    <div class="text-center">
+                        <p class="handwritten handwritten-quote">
+                            "If I can do it, so can you"
+                        </p>
+                        <div class="handwritten text-lg text-gray-500 mt-2">- Ahmed, Founder of Inejih</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="serif-font text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+                    My Journey from <span style="color: #E8A598;">Zero to Fluent</span>
+                </h2>
+                <p class="handwritten text-xl text-gray-600">
+                    Every expert was once a beginner
+                </p>
+            </div>
+            
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="absolute left-8 top-0 bottom-0 w-1 bg-gradient-to-b from-gray-300 via-gray-400 to-gray-300"></div>
+                
+                <!-- Timeline Items -->
+                <div class="space-y-12">
+                    <!-- Stage 1: Zero -->
+                    <div class="relative flex items-start">
+                        <div class="timeline-dot w-16 h-16 rounded-full flex items-center justify-center text-2xl relative z-10">
+                            😰
+                        </div>
+                        <div class="ml-8 paper-texture p-6 rounded-2xl flex-1">
+                            <div class="flex items-center mb-4">
+                                <h3 class="serif-font text-2xl font-bold text-gray-800">Stage Zero</h3>
+                                <div class="sticky-note ml-4 p-2 handwritten text-sm" style="transform: rotate(3deg);">
+                                    "I was terrified!"
+                                </div>
+                            </div>
+                            <p class="serif-font text-gray-700 leading-relaxed">
+                                I couldn't understand a single English word. Movies, songs, conversations—everything was just noise. I felt embarrassed and avoided any situation where English was needed.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Stage 2: Vocabulary -->
+                    <div class="relative flex items-start">
+                        <div class="timeline-dot w-16 h-16 rounded-full flex items-center justify-center text-2xl relative z-10">
+                            📚
+                        </div>
+                        <div class="ml-8 paper-texture p-6 rounded-2xl flex-1">
+                            <div class="flex items-center mb-4">
+                                <h3 class="serif-font text-2xl font-bold text-gray-800">Vocabulary Routine</h3>
+                                <div class="sticky-note ml-4 p-2 handwritten text-sm" style="transform: rotate(-2deg);">
+                                    "10 words daily"
+                                </div>
+                            </div>
+                            <p class="serif-font text-gray-700 leading-relaxed">
+                                I started with just 10 new words every day. Flashcards, repetition, and lots of patience. Slowly, I began recognizing words in movies and songs. It was magical!
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Stage 3: Speaking -->
+                    <div class="relative flex items-start">
+                        <div class="timeline-dot w-16 h-16 rounded-full flex items-center justify-center text-2xl relative z-10">
+                            🗣️
+                        </div>
+                        <div class="ml-8 paper-texture p-6 rounded-2xl flex-1">
+                            <div class="flex items-center mb-4">
+                                <h3 class="serif-font text-2xl font-bold text-gray-800">Speaking Alone Daily</h3>
+                                <div class="sticky-note ml-4 p-2 handwritten text-sm" style="transform: rotate(1deg);">
+                                    "Mirror practice!"
+                                </div>
+                            </div>
+                            <p class="serif-font text-gray-700 leading-relaxed">
+                                I talked to myself in the mirror every morning. Describing my day, my feelings, my dreams—all in English. It felt weird at first, but it built my confidence.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Stage 4: Grammar -->
+                    <div class="relative flex items-start">
+                        <div class="timeline-dot w-16 h-16 rounded-full flex items-center justify-center text-2xl relative z-10">
+                            🔍
+                        </div>
+                        <div class="ml-8 paper-texture p-6 rounded-2xl flex-1">
+                            <div class="flex items-center mb-4">
+                                <h3 class="serif-font text-2xl font-bold text-gray-800">Reverse Grammar Discovery</h3>
+                                <div class="sticky-note ml-4 p-2 handwritten text-sm" style="transform: rotate(-3deg);">
+                                    "Aha moments!"
+                                </div>
+                            </div>
+                            <p class="serif-font text-gray-700 leading-relaxed">
+                                Instead of memorizing grammar rules, I learned them naturally through speaking and listening. When I made mistakes, I discovered the rules. It stuck better this way.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Stage 5: Building App -->
+                    <div class="relative flex items-start">
+                        <div class="timeline-dot w-16 h-16 rounded-full flex items-center justify-center text-2xl relative z-10">
+                            🚀
+                        </div>
+                        <div class="ml-8 paper-texture p-6 rounded-2xl flex-1">
+                            <div class="flex items-center mb-4">
+                                <h3 class="serif-font text-2xl font-bold text-gray-800">Building the App for Others</h3>
+                                <div class="sticky-note ml-4 p-2 handwritten text-sm" style="transform: rotate(2deg);">
+                                    "Sharing is caring"
+                                </div>
+                            </div>
+                            <p class="serif-font text-gray-700 leading-relaxed">
+                                After becoming fluent, I realized my method could help others. I built Inejih to recreate my exact journey—vocabulary building, daily speaking, natural grammar discovery, and AI feedback.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inspiring Pull Quote -->
+    <section class="py-20 px-6 relative">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="paper-texture p-12 rounded-3xl sketch-border relative">
+                <div class="doodle text-4xl absolute top-5 left-5">✨</div>
+                <div class="doodle text-3xl absolute top-5 right-5">🌟</div>
+                <div class="doodle text-4xl absolute bottom-5 left-5">💫</div>
+                <div class="doodle text-3xl absolute bottom-5 right-5">⭐</div>
+                
+                <blockquote class="handwritten text-4xl lg:text-5xl text-gray-800 leading-relaxed mb-8">
+                    "The journey of a thousand miles begins with a single step. Your English journey begins with a single word."
+                </blockquote>
+                <div class="serif-font text-xl text-gray-600">
+                    Every fluent speaker was once a beginner. Your time is now.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Vision -->
+    <section class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="serif-font text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+                    Our <span style="color: #E8A598;">Vision</span>
+                </h2>
+                <p class="serif-font text-xl text-gray-600 max-w-3xl mx-auto">
+                    We believe learning English should be empowering, simple, and focused on real practice
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Empowerment -->
+                <div class="vision-card rounded-3xl p-8 text-center">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full flex items-center justify-center text-4xl" style="background: #E8A598;">
+                        💪
+                    </div>
+                    <h3 class="serif-font text-2xl font-bold text-gray-800 mb-4">Empowerment</h3>
+                    <p class="serif-font text-gray-600 leading-relaxed mb-4">
+                        We believe everyone has the potential to master English, regardless of their starting point or background.
+                    </p>
+                    <div class="handwritten text-lg" style="color: #A8B5A0;">
+                        "You are capable of more than you know"
+                    </div>
+                </div>
+                
+                <!-- Simplicity -->
+                <div class="vision-card rounded-3xl p-8 text-center">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full flex items-center justify-center text-4xl" style="background: #A8B5A0;">
+                        🎯
+                    </div>
+                    <h3 class="serif-font text-2xl font-bold text-gray-800 mb-4">Simplicity</h3>
+                    <p class="serif-font text-gray-600 leading-relaxed mb-4">
+                        Learning shouldn't be complicated. We break down complex language into simple, digestible daily practices.
+                    </p>
+                    <div class="handwritten text-lg" style="color: #A8B5A0;">
+                        "Simple steps, extraordinary results"
+                    </div>
+                </div>
+                
+                <!-- Practice-First -->
+                <div class="vision-card rounded-3xl p-8 text-center">
+                    <div class="w-20 h-20 mx-auto mb-6 rounded-full flex items-center justify-center text-4xl" style="background: #8B7355;">
+                        🎪
+                    </div>
+                    <h3 class="serif-font text-2xl font-bold text-gray-800 mb-4">Practice-First Learning</h3>
+                    <p class="serif-font text-gray-600 leading-relaxed mb-4">
+                        We prioritize speaking and using English over memorizing rules. Real fluency comes from real practice.
+                    </p>
+                    <div class="handwritten text-lg" style="color: #A8B5A0;">
+                        "Practice makes progress, not perfection"
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="paper-texture p-12 rounded-3xl sketch-border">
+                <h2 class="serif-font text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
+                    Ready to Start Your Journey?
+                </h2>
+                <p class="serif-font text-xl text-gray-600 mb-8">
+                    Join thousands who've transformed their English with the same method that worked for me
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all hover:scale-105" style="background: #E8A598; color: white;">
+                        🎯 Start My Journey
+                    </button>
+                    <button class="px-8 py-4 rounded-full text-lg font-bold shadow-xl hover:shadow-2xl transition-all hover:scale-105" style="background: #A8B5A0; color: white;">
+                        📖 Read More Stories
+                    </button>
+                </div>
+                <div class="mt-8 handwritten text-lg" style="color: #8B7355;">
+                    "Your future fluent self is cheering you on!"
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Add interactive effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animate timeline items on scroll
+            const timelineItems = document.querySelectorAll('.timeline-dot');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.transform = 'scale(1.1)';
+                        setTimeout(() => {
+                            entry.target.style.transform = 'scale(1)';
+                        }, 300);
+                    }
+                });
+            });
+            
+            timelineItems.forEach(item => observer.observe(item));
+            
+            // Add hover effects to vision cards
+            document.querySelectorAll('.vision-card').forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px) rotate(1deg)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) rotate(0deg)';
+                });
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'969f98a6a6a7d672',t:'MTc1NDMyNjY3Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

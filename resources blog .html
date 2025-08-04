@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - Learn English with Inejih</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Montserrat', sans-serif;
+        }
+        
+        .card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+        }
+        
+        .filter-pill {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .filter-pill:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .filter-pill.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+        }
+        
+        .search-input {
+            transition: all 0.3s ease;
+        }
+        
+        .search-input:focus {
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+            border-color: #667eea;
+        }
+        
+        .category-tag {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .carousel-container {
+            scroll-behavior: smooth;
+        }
+        
+        .carousel-container::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.6s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.8;
+            }
+        }
+        
+        .featured-image {
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        .popular-card {
+            min-width: 300px;
+            scroll-snap-align: start;
+        }
+        
+        .scroll-container {
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 py-4 px-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center">
+                    <span class="text-white font-bold text-lg">I</span>
+                </div>
+                <h1 class="text-2xl font-bold text-gray-800">Inejih</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Home</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">How It Works</a>
+                <a href="#" class="text-purple-600 font-semibold">Resources</a>
+                <a href="#" class="text-gray-700 hover:text-purple-600 font-medium transition-colors">Contact</a>
+            </nav>
+            <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                Get Started
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="gradient-bg py-20 px-6 text-white text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="heading-font text-5xl lg:text-6xl font-black mb-6">
+                Learning Resources
+            </h1>
+            <p class="text-xl lg:text-2xl font-light mb-8 opacity-90">
+                Explore our learning tips, motivation, and community success stories
+            </p>
+            <div class="flex items-center justify-center space-x-4 text-sm opacity-80">
+                <div class="flex items-center space-x-2">
+                    <span>📚</span>
+                    <span>150+ Articles</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span>🎯</span>
+                    <span>Expert Tips</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <span>🌟</span>
+                    <span>Success Stories</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filters -->
+    <section class="py-12 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <!-- Search Bar -->
+            <div class="max-w-2xl mx-auto mb-8">
+                <div class="relative">
+                    <input 
+                        type="text" 
+                        placeholder="Search articles, tips, and resources..." 
+                        class="search-input w-full px-6 py-4 pl-12 rounded-2xl border border-gray-200 focus:outline-none text-lg"
+                        id="searchInput"
+                    >
+                    <div class="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="flex flex-wrap justify-center gap-3 mb-8">
+                <button class="filter-pill active bg-gray-100 text-gray-700 px-6 py-3 rounded-full font-medium" data-category="all">
+                    All Resources
+                </button>
+                <button class="filter-pill bg-red-100 text-red-700 px-6 py-3 rounded-full font-medium" data-category="speaking">
+                    🗣️ Speaking Tips
+                </button>
+                <button class="filter-pill bg-blue-100 text-blue-700 px-6 py-3 rounded-full font-medium" data-category="vocabulary">
+                    📚 Vocabulary
+                </button>
+                <button class="filter-pill bg-green-100 text-green-700 px-6 py-3 rounded-full font-medium" data-category="grammar">
+                    ✏️ Grammar Hacks
+                </button>
+                <button class="filter-pill bg-purple-100 text-purple-700 px-6 py-3 rounded-full font-medium" data-category="motivation">
+                    💪 Motivation
+                </button>
+                <button class="filter-pill bg-yellow-100 text-yellow-700 px-6 py-3 rounded-full font-medium" data-category="success">
+                    🌟 Success Stories
+                </button>
+                <button class="filter-pill bg-pink-100 text-pink-700 px-6 py-3 rounded-full font-medium" data-category="culture">
+                    🌍 Culture & Context
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="py-12 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="articlesGrid">
+                
+                <!-- Article Card 1 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="speaking">
+                    <div class="featured-image h-48 bg-gradient-to-br from-red-400 to-pink-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            🎤
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-red-500 text-white px-3 py-1 rounded-full">Speaking Tips</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            5 Daily Speaking Exercises That Actually Work
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Transform your speaking confidence with these simple daily exercises. No partner needed - just you and 15 minutes a day.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>5 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 2 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="vocabulary">
+                    <div class="featured-image h-48 bg-gradient-to-br from-blue-400 to-cyan-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            📚
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-blue-500 text-white px-3 py-1 rounded-full">Vocabulary</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            The 100 Most Common English Words You Must Know
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Master these essential words and understand 50% of all English conversations. Includes pronunciation guide and examples.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>8 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 3 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="grammar">
+                    <div class="featured-image h-48 bg-gradient-to-br from-green-400 to-emerald-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            ✏️
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-green-500 text-white px-3 py-1 rounded-full">Grammar Hacks</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            Grammar Without Rules: Learn Naturally
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Discover how to absorb grammar naturally through context and practice, just like native speakers learned as children.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>6 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 4 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="success">
+                    <div class="featured-image h-48 bg-gradient-to-br from-yellow-400 to-orange-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            🌟
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-yellow-500 text-white px-3 py-1 rounded-full">Success Stories</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            From Zero to Fluent: Maria's 6-Month Journey
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            How Maria went from speaking no English to landing her dream job in just 6 months using our daily practice method.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>4 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 5 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="motivation">
+                    <div class="featured-image h-48 bg-gradient-to-br from-purple-400 to-indigo-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            💪
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-purple-500 text-white px-3 py-1 rounded-full">Motivation</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            Overcoming the Fear of Making Mistakes
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Why mistakes are your best friends in language learning and how to embrace them for faster progress.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>7 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 6 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="culture">
+                    <div class="featured-image h-48 bg-gradient-to-br from-pink-400 to-rose-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            🌍
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-pink-500 text-white px-3 py-1 rounded-full">Culture & Context</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            Understanding American vs British English
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Navigate the differences in vocabulary, pronunciation, and cultural context between American and British English.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>9 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 7 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="speaking">
+                    <div class="featured-image h-48 bg-gradient-to-br from-teal-400 to-blue-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            🎯
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-teal-500 text-white px-3 py-1 rounded-full">Speaking Tips</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            Perfect Your Pronunciation with Mirror Practice
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            The simple mirror technique that helped thousands improve their pronunciation and build speaking confidence.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>5 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 8 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="vocabulary">
+                    <div class="featured-image h-48 bg-gradient-to-br from-indigo-400 to-purple-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            🧠
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-indigo-500 text-white px-3 py-1 rounded-full">Vocabulary</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            Memory Techniques for Vocabulary Retention
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            Science-backed methods to remember new words faster and never forget them again.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>6 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Article Card 9 -->
+                <article class="card-hover bg-white rounded-2xl shadow-lg overflow-hidden fade-in" data-category="success">
+                    <div class="featured-image h-48 bg-gradient-to-br from-emerald-400 to-teal-500 relative">
+                        <div class="absolute inset-0 flex items-center justify-center text-white text-6xl">
+                            🚀
+                        </div>
+                        <div class="absolute top-4 left-4">
+                            <span class="category-tag bg-emerald-500 text-white px-3 py-1 rounded-full">Success Stories</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="heading-font text-xl font-bold text-gray-800 mb-3">
+                            How Ahmed Built Inejih: A Founder's Story
+                        </h3>
+                        <p class="text-gray-600 mb-4 leading-relaxed">
+                            The inspiring journey of how our founder went from zero English to creating an app that helps thousands learn.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-gray-500">
+                                <span>📅</span>
+                                <span>10 min read</span>
+                            </div>
+                            <button class="text-purple-600 font-semibold hover:text-purple-700 transition-colors">
+                                Read More →
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button class="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-8 py-4 rounded-full font-semibold hover:shadow-lg transition-all hover:scale-105">
+                    Load More Articles
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Resources Carousel -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="heading-font text-4xl lg:text-5xl font-bold text-gray-800 mb-4">
+                    Popular Resources
+                </h2>
+                <p class="text-xl text-gray-600">
+                    Our most loved articles and guides
+                </p>
+            </div>
+
+            <!-- Carousel Container -->
+            <div class="relative">
+                <div class="carousel-container scroll-container flex space-x-6 overflow-x-auto pb-4" id="popularCarousel">
+                    
+                    <!-- Popular Card 1 -->
+                    <div class="popular-card bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl p-8 text-white flex-shrink-0">
+                        <div class="text-5xl mb-4">🎯</div>
+                        <h3 class="heading-font text-2xl font-bold mb-3">
+                            The Ultimate English Learning Roadmap
+                        </h3>
+                        <p class="text-purple-100 mb-6">
+                            A complete step-by-step guide from beginner to advanced fluency.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-purple-200">⭐ 4.9 • 2.5k reads</span>
+                            <button class="bg-white text-purple-600 px-4 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                                Read Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Popular Card 2 -->
+                    <div class="popular-card bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl p-8 text-white flex-shrink-0">
+                        <div class="text-5xl mb-4">💬</div>
+                        <h3 class="heading-font text-2xl font-bold mb-3">
+                            Conversation Starters for Any Situation
+                        </h3>
+                        <p class="text-blue-100 mb-6">
+                            Never run out of things to say with these proven conversation techniques.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-blue-200">⭐ 4.8 • 1.8k reads</span>
+                            <button class="bg-white text-blue-600 px-4 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                                Read Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Popular Card 3 -->
+                    <div class="popular-card bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl p-8 text-white flex-shrink-0">
+                        <div class="text-5xl mb-4">📱</div>
+                        <h3 class="heading-font text-2xl font-bold mb-3">
+                            Best Apps and Tools for English Learners
+                        </h3>
+                        <p class="text-green-100 mb-6">
+                            Curated list of the most effective tools to accelerate your learning.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-green-200">⭐ 4.7 • 3.2k reads</span>
+                            <button class="bg-white text-green-600 px-4 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                                Read Now
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Popular Card 4 -->
+                    <div class="popular-card bg-gradient-to-br from-orange-500 to-red-500 rounded-2xl p-8 text-white flex-shrink-0">
+                        <div class="text-5xl mb-4">🎬</div>
+                        <h3 class="heading-font text-2xl font-bold mb-3">
+                            Learn English Through Movies and TV Shows
+                        </h3>
+                        <p class="text-orange-100 mb-6">
+                            Turn your entertainment time into effective learning sessions.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-sm text-orange-200">⭐ 4.9 • 2.1k reads</span>
+                            <button class="bg-white text-orange-600 px-4 py-2 rounded-full font-semibold hover:shadow-lg transition-all">
+                                Read Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Navigation -->
+                <button class="absolute left-0 top-1/2 transform -translate-y-1/2 bg-white rounded-full p-3 shadow-lg hover:shadow-xl transition-all" onclick="scrollCarousel('left')">
+                    <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                </button>
+                <button class="absolute right-0 top-1/2 transform -translate-y-1/2 bg-white rounded-full p-3 shadow-lg hover:shadow-xl transition-all" onclick="scrollCarousel('right')">
+                    <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="py-20 px-6 gradient-bg text-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="heading-font text-4xl lg:text-5xl font-bold mb-6">
+                Stay Updated
+            </h2>
+            <p class="text-xl mb-8 opacity-90">
+                Get the latest learning tips and resources delivered to your inbox
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center max-w-md mx-auto">
+                <input 
+                    type="email" 
+                    placeholder="Enter your email" 
+                    class="flex-1 px-6 py-4 rounded-full text-gray-800 focus:outline-none focus:ring-4 focus:ring-white/20"
+                >
+                <button class="bg-white text-purple-600 px-8 py-4 rounded-full font-semibold hover:shadow-lg transition-all">
+                    Subscribe
+                </button>
+            </div>
+            <p class="text-sm opacity-70 mt-4">
+                ✅ Weekly tips • ✅ No spam • ✅ Unsubscribe anytime
+            </p>
+        </div>
+    </section>
+
+    <script>
+        // Filter functionality
+        const filterButtons = document.querySelectorAll('.filter-pill');
+        const articles = document.querySelectorAll('[data-category]');
+        const searchInput = document.getElementById('searchInput');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+                
+                const category = button.dataset.category;
+                filterArticles(category);
+            });
+        });
+
+        function filterArticles(category) {
+            articles.forEach(article => {
+                if (category === 'all' || article.dataset.category === category) {
+                    article.style.display = 'block';
+                    article.classList.add('fade-in');
+                } else {
+                    article.style.display = 'none';
+                }
+            });
+        }
+
+        // Search functionality
+        searchInput.addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            
+            articles.forEach(article => {
+                const title = article.querySelector('h3').textContent.toLowerCase();
+                const content = article.querySelector('p').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || content.includes(searchTerm)) {
+                    article.style.display = 'block';
+                } else {
+                    article.style.display = 'none';
+                }
+            });
+        });
+
+        // Carousel functionality
+        function scrollCarousel(direction) {
+            const carousel = document.getElementById('popularCarousel');
+            const scrollAmount = 320; // Width of one card plus gap
+            
+            if (direction === 'left') {
+                carousel.scrollLeft -= scrollAmount;
+            } else {
+                carousel.scrollLeft += scrollAmount;
+            }
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all article cards
+        articles.forEach(article => {
+            observer.observe(article);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'969fa07715709dae',t:'MTc1NDMyNjk5Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
